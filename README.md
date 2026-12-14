@@ -1,5 +1,7 @@
 # Verra VCS project lookup bookmarklet (and other carbon credit snippets)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25175483.svg)](https://doi.org/10.5281/zenodo.25175483)
+
 One click on a Verra (VCS) or Gold Standard project page opens that project in the free OffsetMap lookup. Create a bookmark and paste this line as its address:
 
 ```
