@@ -37,11 +37,11 @@ python python/retirements_by_registry.py --year 2025
 ## Ledger pages
 
 - Registry ID lookup and developer notes: <https://offsetmap.com/blog/carbon-credit-developers/>
-- Monthly retirements (source of the CSV above): <https://offsetmap.com/blog/carbon-credit-retirements-november-2026/>
+- Monthly retirements, November 2026 article: <https://offsetmap.com/blog/carbon-credit-retirements-november-2026/>
 - Carbon credit statistics (issued vs retired by registry): <https://offsetmap.com/blog/carbon-credit-statistics/>
 - Unretired carbon credits: <https://offsetmap.com/blog/unretired-carbon-credits/>
 - Retiring carbon credits: <https://offsetmap.com/blog/retiring-carbon-credits/>
 - Methodology and corrections: <https://offsetmap.com/blog/methodology/>
 - All Ledger articles: <https://offsetmap.com/blog/>
 
-Published CSV files can be replaced when the Ledger revises a figure (<https://offsetmap.com/blog/data-revisions/>). The "November 2026" file name is fixed; a later article will carry newer months.
+Published CSV files can be replaced when the Ledger revises a figure (<https://offsetmap.com/blog/data-revisions/>). The monthly retirements file (<https://offsetmap.com/blog/data/retirements-monthly.csv>) keeps its address and gets a new row each month.
