@@ -1,6 +1,6 @@
 """Read the monthly retirements CSV that the OffsetMap Ledger publishes and print totals per registry.
 
-Standard library only. Default file: "November 2026" Ledger article, one row per month since 2016.
+Standard library only. Default file: the Ledger's monthly file, one row per month since 2016, new months added.
 Pass another published Ledger CSV URL as the first argument (it must have a "Month (YYYY-MM)" column).
 
     python retirements_by_registry.py
@@ -11,8 +11,7 @@ import csv
 import io
 import urllib.request
 
-URL = ("https://offsetmap.com/blog/carbon-credit-retirements-november-2026/"
-       "carbon-credit-retirements-november-2026-tiles.csv")
+URL = "https://offsetmap.com/blog/data/retirements-monthly.csv"
 REGISTRIES = ("Verra", "Gold Standard", "ACR", "CAR")
 
 
